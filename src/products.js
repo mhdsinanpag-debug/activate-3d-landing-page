@@ -1,0 +1,51 @@
+// The two layouts specify normalized screen centers, height and clockwise tilt.
+export const products = [
+  {
+    name: 'Fruit Punch',
+    color: '#ec1021',
+    tint: [1.14, 0.035, 0.045],
+    description: 'A bright blend of red berries and tropical fruit, with a crisp citrus finish.',
+    desktop: [0.695, 0.585, 0.687, 7],
+    mobile: [0.764, 0.633, 0.487, 8],
+  },
+  {
+    name: 'Lemon Lime',
+    color: '#79c833',
+    tint: [0.51, 1.12, 0.1],
+    description: 'Zesty lemon meets fresh lime in a light, tangy blend.',
+    desktop: [0.545, 0.602, 0.412, -13],
+    mobile: [0.409, 0.674, 0.29, -12],
+  },
+  {
+    name: 'Pink Lemonade',
+    color: '#ed1677',
+    tint: [1.18, 0.025, 0.51],
+    description: 'A splash of juicy berry softens the tart bite of classic lemonade.',
+    desktop: [0.411, 0.508, 0.498, 5],
+    mobile: [0.474, 0.345, 0.305, 7],
+  },
+  {
+    name: 'Blue Raspberry',
+    color: '#0084d5',
+    tint: [0.015, 0.61, 1.17],
+    description: 'A cool burst of raspberry with a sweet start and a lively, tart finish.',
+    desktop: [0.278, 0.371, 0.349, -11],
+    mobile: [0.186, 0.432, 0.242, -12],
+  },
+  {
+    name: 'Citrus Burst',
+    color: '#f7b500',
+    tint: [1.28, 0.91, 0.012],
+    description: 'Sunshine in a bottle, with notes of sweet tangerine and tart lemon.',
+    desktop: [0.255, 0.664, 0.262, -24],
+    mobile: [0.162, 0.692, 0.179, -21],
+  },
+  {
+    name: 'Orange Mango',
+    color: '#ff7610',
+    tint: [1.27, 0.49, 0.036],
+    description: 'Smooth mango and juicy orange come together for a mellow tropical finish.',
+    desktop: [0.151, 0.404, 0.265, 16],
+    mobile: [0.801, 0.272, 0.168, 18],
+  },
+]
