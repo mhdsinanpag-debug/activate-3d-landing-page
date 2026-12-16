@@ -69,8 +69,6 @@ const buttons = products.map(({ name, color }, i) => {
   return { hit, swatch }
 })
 setupMenu(() => go(0))
-$('.prev').onclick = () => select(mod(current - 1))
-$('.next').onclick = () => select(mod(current + 1))
 explore.onclick = () => go(progress < 0.5 ? 1 : 0)
 
 function resize() {

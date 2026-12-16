@@ -71,7 +71,6 @@ header,
 nav,
 .brand,
 .cta,
-.controls,
 #swatches,
 #explore {
   display: flex;
@@ -225,13 +224,11 @@ aside {
     color 0.25s,
     transform 0.25s;
 }
-#explore .circle,
-.controls .circle {
+#explore .circle {
   border: 1px solid #fff;
   background: #ffffff29;
 }
-#explore:hover .circle,
-.controls .circle:hover {
+#explore:hover .circle {
   background: #fff;
   color: var(--blue);
 }
@@ -309,14 +306,8 @@ p {
   font-size: clamp(16px, 1.25vw, 22px);
   max-width: 23em;
 }
-.controls {
-  gap: 24px;
-  margin-top: 5vh;
-}
-.prev svg {
-  transform: rotate(180deg);
-}
 #swatches {
+  margin-top: 5vh;
   gap: 5px;
 }
 #swatches button {
@@ -406,9 +397,6 @@ dialog input {
   .brand {
     width: 23%;
   }
-  .controls {
-    gap: 12px;
-  }
   #details {
     left: 6%;
   }
@@ -489,15 +477,9 @@ dialog input {
     margin: auto;
     font-size: clamp(14px, 1.9vh, 19px);
   }
-  .controls {
+  #swatches {
     justify-content: center;
     margin-top: 2.4vh;
-    gap: 14px;
-  }
-  .controls .circle {
-    width: 37px;
-  }
-  #swatches {
     gap: 1px;
   }
   #swatches button {
@@ -531,11 +513,8 @@ dialog input {
     top: 44%;
     width: 45%;
   }
-  .controls {
-    gap: 10px;
-    margin-top: 2vh;
-  }
   #swatches {
+    margin-top: 2vh;
     gap: 0;
   }
   #swatches button {
@@ -552,9 +531,6 @@ html {
   .store {
     font-size: 12px;
     padding: 0 9px;
-  }
-  .controls {
-    gap: 7px;
   }
 }
 .snap {

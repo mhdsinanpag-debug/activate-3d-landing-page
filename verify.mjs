@@ -26,13 +26,15 @@ try {
   await ready()
   await page.mouse.wheel(0, 105)
   await flavor('Fruit Punch')
-  await query('.next').click()
+  assert.equal(await query('#details button:not(#swatches button)').count(), 0)
+  assert.equal(await query('#swatches button').count(), 6)
+  await page.getByRole('button', { name: 'Lemon Lime', exact: true }).click()
   await flavor('Lemon Lime')
-  await query('.prev').click()
+  await page.getByRole('button', { name: 'Fruit Punch', exact: true }).click()
   await flavor('Fruit Punch')
   await query('#explore').click()
   await lineup()
-  console.log('Wheel, arrows and return passed')
+  console.log('Wheel, flavor dots and return passed')
   await page.emulateMedia({ reducedMotion: 'reduce' })
   for (const name of [
     'Fruit Punch',
@@ -88,6 +90,9 @@ try {
   await ready()
   await query('#explore').click()
   await flavor('Fruit Punch')
+  assert.equal(await query('#details button').count(), 6)
+  await query('#swatches button').nth(2).click()
+  await flavor('Pink Lemonade')
   assert.deepEqual(errors, [])
   console.log('Mobile menu and WebGL fallback passed')
 } finally {
