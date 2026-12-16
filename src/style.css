@@ -199,13 +199,10 @@ canvas,
 #choices[inert] button {
   pointer-events: none;
 }
-#explore,
-aside {
+#explore {
   position: absolute;
   bottom: 5%;
   z-index: 2;
-}
-#explore {
   left: var(--edge);
   gap: 15px;
   text-transform: uppercase;
@@ -237,32 +234,6 @@ aside {
 }
 #explore.up svg {
   transform: rotate(-90deg);
-}
-aside {
-  display: grid;
-  gap: 10px;
-  right: var(--edge);
-}
-aside .circle {
-  background: #fff;
-  color: #17669b;
-  box-shadow: 0 4px 16px #2453710c;
-}
-aside .circle:hover {
-  transform: translateY(-3px);
-  color: #fff;
-  background: var(--blue);
-}
-aside svg {
-  width: 48%;
-  height: 48%;
-  fill: currentColor;
-}
-#twitter {
-  color: #10a9df;
-}
-#twitter:hover {
-  color: white;
 }
 #details {
   position: absolute;
@@ -453,10 +424,6 @@ dialog input {
     top: 8%;
     font-size: 20.45vw;
   }
-  #explore,
-  aside {
-    bottom: 4%;
-  }
   #details {
     text-align: center;
     top: auto;
@@ -485,13 +452,8 @@ dialog input {
   #swatches button {
     width: min(8vw, 31px);
   }
-  aside {
-    display: flex;
-  }
-  aside .circle {
-    width: 38px;
-  }
   #explore {
+    bottom: 4%;
     gap: 10px;
     letter-spacing: 0.11em;
   }

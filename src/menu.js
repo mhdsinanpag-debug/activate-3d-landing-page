@@ -67,7 +67,4 @@ export function setupMenu(home) {
   dialog.onclick = (e) => {
     if (e.target === dialog && !dialog.matches(':hover')) dialog.close()
   }
-  const url = encodeURIComponent(window.location.href)
-  document.querySelector('#facebook').href += '?u=' + url
-  document.querySelector('#twitter').href += '?url=' + url
 }
